@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Battle Grounds: Castle War</title>
+<meta name="description" content="A real-time strategy game for iPhone and iPad. Build a castle, lead one of six armies and bring down your enemy's walls.">
+<link rel="icon" href="art/icon.jpg">
+<style>
+:root{color-scheme:light;--night:#1d2a44;--sand:#edcd8e;--ink:#2a1c12;--gold:#ffd166;--red:#a5261d}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--night);color:#fff;font:17px/1.55 -apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;overflow-x:clip}
+img,video{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.1;margin:0;text-wrap:balance}
+h2{font-size:clamp(1.8rem,4vw,2.7rem)}h3{font-size:1.3rem}p{margin:.6rem 0 0;max-width:36rem}
+a{color:inherit}a:focus-visible,video:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.band{padding:clamp(40px,6vw,80px) max(5vw,18px)}.in{max-width:1180px;margin:0 auto}
+.hero{position:relative;min-height:min(92vh,820px);display:grid;align-content:space-between;justify-items:center;text-align:center;padding:26px max(5vw,18px) 44px;background:linear-gradient(#0d152699 0,#0d152600 45%,#1d2a44cc 78%,#1d2a44 100%),url(art/hero.jpg) 47% 40%/cover}
+.hero h1{width:min(620px,88vw)}.hero p{font-size:clamp(1.1rem,2.4vw,1.4rem);line-height:1.4;margin:0 auto;text-shadow:0 1px 10px #000a}
+.soon{display:inline-block;margin-top:20px;padding:.7em 1.3em;border-radius:10px;border:3px solid #e9b23e;background:linear-gradient(#c4352a,#8c1d15);font:700 1.05rem Georgia,serif;box-shadow:0 6px 18px #0008}
+.films{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:26px}video{width:100%;aspect-ratio:1280/592;border-radius:12px;background:#000}figure{margin:0}figcaption{margin-top:8px;color:#d4ddee}
+.sand{background:var(--sand);color:var(--ink)}
+.armies{list-style:none;margin:30px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:38px 30px}.armies img{height:clamp(130px,17vw,205px);width:100%;object-fit:contain;object-position:left bottom;margin-bottom:14px}
+.play{background:#6b2417}.row{display:grid;grid-template-columns:1.45fr 1fr;gap:clamp(22px,4vw,56px);align-items:center}.row+.row{margin-top:clamp(36px,5vw,64px)}.row:nth-child(even){grid-template-columns:1fr 1.45fr}.row:nth-child(even) img{order:2}.row img{border-radius:12px;box-shadow:0 14px 34px #0006}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin:28px 0 0}.facts div{display:flex;flex-direction:column-reverse;justify-content:flex-end}dt{color:#d4ddee}dd{margin:0;font:700 clamp(2.2rem,5vw,3.4rem)/1 Georgia,serif;color:var(--gold)}
+footer{padding:26px max(5vw,18px) 40px;background:#141d31;color:#c3cde0}footer .in{display:flex;flex-wrap:wrap;gap:10px 26px;align-items:center}footer a{padding:8px 0}
+@media(max-width:820px){.armies{grid-template-columns:repeat(2,minmax(0,1fr))}.films,.row,.row:nth-child(even){grid-template-columns:minmax(0,1fr)}.row:nth-child(even) img{order:0}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.armies{gap:30px 18px}.armies p{font-size:1rem;line-height:1.45}h3{font-size:1.15rem}.hero{min-height:600px}}
+</style>
+</head>
+<body>
+<header class="hero">
+<h1><img src="art/title.png" alt="Battle Grounds: Castle War"></h1>
+<div><p>Build a castle, lead one of six armies, and burn your enemy's walls to the ground. A real-time strategy game for iPhone and iPad.</p>
+<!-- When the game is out, change the next line to a link:  <a class="soon" href="YOUR APP STORE LINK">Get it on the App Store</a> -->
+<span class="soon">Coming soon to the App Store</span></div>
+</header>
+<main>
+<section class="band"><div class="in">
+<h2>See it in battle</h2>
+<div class="films">
+<figure><video controls playsinline preload="none" poster="art/desert.jpg"><source src="art/video1.mp4" type="video/mp4"></video><figcaption>Desert, lava, snow and crystal lands</figcaption></figure>
+<figure><video controls playsinline preload="none" poster="art/wall.jpg"><source src="art/video2.mp4" type="video/mp4"></video><figcaption>Castles, a river crossing and the great wall</figcaption></figure>
+</div></div></section>
+<section class="band sand"><div class="in">
+<h2>Six armies, six ways to win</h2>
+<p>Each has its own castle, nine kinds of troops and a special power.</p>
+<ul class="armies">
+<li><img src="art/army0.png" alt="" loading="lazy"><h3>Knights of the Crown</h3><p>Strong towers and a tougher castle. <strong>Arrow Storm</strong> rains arrows on the thickest group of enemies.</p></li>
+<li><img src="art/army1.png" alt="" loading="lazy"><h3>Ironjaw Orks</h3><p>Harder hits and faster feet, behind a weaker castle. <strong>War Cry</strong> makes every troop hit harder and run faster.</p></li>
+<li><img src="art/army2.png" alt="" loading="lazy"><h3>The Gravebound</h3><p>Cheap troops, and some of the fallen rise again. <strong>Raise Dead</strong> calls warriors back from where they fell.</p></li>
+<li><img src="art/army3.png" alt="" loading="lazy"><h3>Iron Protocol</h3><p>Tough machines and a castle that repairs itself. <strong>EMP Pulse</strong> freezes every enemy on the field.</p></li>
+<li><img src="art/army4.png" alt="" loading="lazy"><h3>The Infiltrators</h3><p>Fast, frail creatures that hatch from their victims. <strong>Infest</strong> turns enemies to your side.</p></li>
+<li><img src="art/army5.png" alt="" loading="lazy"><h3>Elves of the Arcane</h3><p>Mages who strike from afar and slowly heal. <strong>Arcane Ward</strong> heals your troops and halves the damage they take.</p></li>
+</ul></div></section>
+<div class="band play"><div class="in">
+<section class="row"><img src="art/castle.jpg" width="1600" height="736" alt="A knights' castle with troop buildings and an army waiting in the yard" loading="lazy"><div><h2>Build a castle worth defending</h2><p>Mine gold, cut timber and quarry stone. Put up barracks, stables and vehicle works inside your walls, hire builders to work faster, and upgrade your castle, your walls and every kind of troop.</p></div></section>
+<section class="row"><img src="art/wall.jpg" width="1600" height="736" alt="Orks and knights fighting in a gap in the great wall" loading="lazy"><div><h2>Break through</h2><p>Fog hides whatever your troops can't see. Capture mines and forests, beat the guards who hold the roads, and on some maps bring down a great wall before you can reach the enemy at all.</p></div></section>
+<section class="row"><img src="art/survival.jpg" width="1600" height="736" alt="Knights defending the road to their castle against the undead" loading="lazy"><div><h2>Hold out in Survival</h2><p>The waves keep coming, and each is bigger than the last. See how far you get, then compare your best wave with other players.</p></div></section>
+</div></div>
+<section class="band"><div class="in">
+<h2>Play alone or with friends</h2>
+<p>Fight through the campaign, set up a quick battle, or take on other players through Game Center or on the same Wi-Fi. Then watch the replay with the whole map in view.</p>
+<dl class="facts"><div><dt>campaign battles</dt><dd>60</dd></div><div><dt>kinds of land</dt><dd>16</dd></div><div><dt>achievements</dt><dd>29</dd></div><div><dt>ads or in-app purchases</dt><dd>0</dd></div></dl>
+</div></section>
+</main>
+<footer><div class="in"><span>&copy; 2026 KECHBS Software</span><a href="support.html">Support</a><a href="privacy.html">Privacy policy</a></div></footer>
+</body>
+</html>
